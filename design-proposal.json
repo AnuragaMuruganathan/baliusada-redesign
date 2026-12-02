@@ -1,0 +1,18 @@
+{
+  "site": "baliusada",
+  "industry": "meditation-center",
+  "style": {
+    "primary": "#103 Monastic Minimalism",
+    "supporting": ["#12 Organic Modernism"],
+    "layout": ["#62 Asymmetric Grid Design"],
+    "interaction": ["#71 Micro-interaction-Driven UI"]
+  },
+  "fonts": ["Montserrat"],
+  "palette": ["#005E2C", "#FFA200", "#F4F5EF", "#153B2C"],
+  "hero": "asymmetric full-screen composition with a forest text column beside the original lumbung photograph, clear sentence-case Montserrat typography, and no text over photography",
+  "sections": ["split hero", "profile and four practice icon mosaic", "tabbed program editorial", "daily practice and e-book split", "compact schedule ledger", "testimonial portrait triptych", "static asymmetric gallery", "news and product grids", "contact panel plus compact footer"],
+  "motifs": ["the open gold circle from the Bali Usada logo used as a single restrained section frame"],
+  "components": ["ProgramTabs", "PracticeIcons", "ScheduleList", "GalleryMosaic", "ResourcePanel"],
+  "header": "sticky forest header, original white-gold logo left, eight direct section links and registration action",
+  "footer": "compact forest footer with aligned logo, section links and contact details"
+}

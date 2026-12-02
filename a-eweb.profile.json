@@ -1,0 +1,55 @@
+{
+  "site": "baliusada",
+  "originalUrl": "https://baliusada.com/",
+  "originalDomain": "baliusada.com",
+  "siteType": "single-page",
+  "industry": "meditation-center",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Montserrat",
+    "allowed": ["Montserrat"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#005E2C", "#FFA200"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.3,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "subtle",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#103 Monastic Minimalism",
+    "supporting": ["#12 Organic Modernism"],
+    "layout": ["#62 Asymmetric Grid Design"],
+    "interaction": ["#71 Micro-interaction-Driven UI"]
+  },
+  "notes": [
+    "Single-page consolidation of the original Indonesian site.",
+    "No gaps between sections; internal padding remains consistent and restrained.",
+    "Only original Bali Usada assets and local Montserrat font files are used."
+  ]
+}
